@@ -1,0 +1,75 @@
+/* VARIÁVEIS */
+:root {
+    --cor-fundo: #f4f4f4;
+    --cor-menu: #333;
+    --cor-texto: white;
+    --cor-card: white;
+    --cor-borda: #ccc;
+
+    --fonte-principal: Arial, sans-serif;
+}
+
+/* CONFIGURAÇÕES GERAIS */
+body {
+    margin: 0;
+    font-family: var(--fonte-principal);
+    background-color: var(--cor-fundo);
+}
+
+/* CABEÇALHO */
+header {
+    background-color: var(--cor-menu);
+    color: var(--cor-texto);
+    text-align: center;
+    padding: 20px;
+}
+
+/* MENU HORIZONTAL */
+nav {
+    background-color: #444;
+
+    /* MENU FIXO */
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    padding: 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* CONTAINER EM COLUNAS */
+.container {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+
+    padding: 20px;
+}
+
+/* CARDS */
+.card {
+    background-color: var(--cor-card);
+
+    border: 1px solid var(--cor-borda);
+
+    padding: 20px;
+
+    border-radius: 10px;
+}
